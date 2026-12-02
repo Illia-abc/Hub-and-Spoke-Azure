@@ -18,3 +18,8 @@ infrastructure/**/*.json
 .DS_Store
 Thumbs.db
 *.log
+
+# Terraform
+.terraform/
+*.tfstate*
+*.tfvars
