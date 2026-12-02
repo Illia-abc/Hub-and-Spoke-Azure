@@ -1,0 +1,16 @@
+# Azure
+subscription_id = "00000000-0000-0000-0000-000000000000"
+location        = "polandcentral"
+
+# Project
+resource_group_name = "rg-hubspoke-tf"
+environment         = "dev"
+
+# VM access
+ssh_public_key = "ssh-ed25519 AAAA... user@host"
+
+# Phases (expensive ones are off by default)
+deploy_compute  = false
+deploy_firewall = false
+deploy_bastion  = false
+deploy_policy   = false
